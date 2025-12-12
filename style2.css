@@ -1,0 +1,121 @@
+.profiletitle{
+	font-family:Arial,Helvetica, sans-serif;
+	font-size: 45px;
+	color:beige;
+	text-align: center;
+	border-width: 5px 10px;
+	border-style: dashed;
+	border-color: yellow;
+	
+	
+}
+
+.intro{
+	color: white;
+	font-weight: bold;
+	font-size: 30px;
+	font-style: italic;
+	
+	text-align: center;
+	 font-family: "Brush Script MT", cursive;
+	
+	
+}
+
+body {
+    background-image: url('../images/img1.jpg'); 
+       background-repeat: no-repeat;
+       background-size: cover;
+
+}
+
+
+.nav-box 
+{
+    border: 4px double black;   
+    width: 200px;               
+    margin: 20px auto;         
+    text-align: center;        
+    padding: 30px;    
+    border-color: teal;          
+}
+
+.nav-box a {
+    display: block;         
+    margin: 5px 0;
+    text-decoration: none;
+    color:gold;
+    font-weight: bold;
+    font-size: 30px;
+
+
+}
+
+.nav-box a::before {
+    content: ">> ";            
+    color: gold;               
+    font-weight: bold;
+}
+
+.corner-text {
+    position: fixed;         
+    bottom: 20px;             
+    left: 20px;               
+    max-width: 320px;        
+    background-color: rgba(0, 0, 0, 0.7);  
+    color: gold;             
+    padding: 15px;
+    border: 3px double teal;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+.corner-text p {
+    margin: 2px 0;
+    text-align: left;
+}
+
+.corner-image {
+    position: fixed;  
+    center: 70px;        
+    right: 50px;      
+    width: 350px;    
+    height: auto;
+    bottom: 50px;
+    border-radius: 8px;      
+    border: 3px solid teal;    
+}
+
+
+
+.right-text {
+    
+    font-size: 18px;
+    font-weight: bold;
+    color: beige;
+   bottom:70px;
+   top: 50px;
+    text-align:right;
+     margin-top: -250px; 
+     margin-right: 50px;
+     text-decoration:underline ;
+     font-family: "Georgia", serif; 
+}
+
+
+#offerButton {
+    display: block;
+    margin-right: 100px;
+    margin-top: 10px;
+    margin-left: auto;      
+    padding: 6px 12px;
+    background-color: teal;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+#offerButton:hover {
+    background-color: #009999;
+}

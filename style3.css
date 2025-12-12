@@ -1,0 +1,101 @@
+.info
+{
+    float: right;
+    width: 300px;
+    font-weight: bold;  
+    color: beige;
+    font-style: italic;
+    font-size:15px;
+    line-height: 1.5em;
+    margin-right: 150px;
+
+    border-width: 10px 10px;
+	border-style: solid;
+	border-color: black;
+
+	padding: 15px;           
+    box-sizing: border-box; 
+
+    word-wrap: break-word;   
+    overflow-wrap: break-word; 
+    white-space: normal;      
+}
+
+.title{
+     font-family: "Georgia", serif;
+    font-size: 45px;
+    color:white;
+    text-align: center;
+    border-width: 5px 10px;
+    border-style: dashed;
+    border-color: mediumpurple;
+}
+
+.feedback-box {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.7);  /* match your cafe theme */
+  border: 3px double teal;
+  border-radius: 10px;
+  color: gold;
+  font-family: "Verdana", sans-serif;
+}
+
+.feedback-box h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.feedback-box label {
+  display: block;
+  margin: 8px 0 4px;
+  font-weight: bold;
+}
+
+.feedback-box input,
+.feedback-box select,
+.feedback-box textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid teal;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  background-color: #222;
+  color: gold;
+}
+
+.feedback-box button {
+  width: 100%;
+  padding: 10px;
+  background-color: teal;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.feedback-box button:hover {
+  background-color: #009999;
+}
+
+body {
+  background: linear-gradient(to bottom, #4b2e17, #140b07);
+}
+
+.contact-info p {
+  margin: 6px 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: whitesmoke;
+}
+
+
+.Back
+{
+    color: gold;
+    text-align: center;
+    font-size: 30px;
+}
